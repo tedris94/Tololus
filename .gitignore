@@ -1,0 +1,21 @@
+node_modules/
+client/node_modules/
+client/dist/
+server/dist/
+.env
+DEMO_USERS_PASSWORDS.txt
+uploads/*
+!uploads/.gitkeep
+uploads/private/*
+!uploads/private/.gitkeep
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Local deploy staging / packaging artifacts
+_deploy_stage/
+_og_deploy/
+*.tar.gz
+*.zip
+*.tgz
